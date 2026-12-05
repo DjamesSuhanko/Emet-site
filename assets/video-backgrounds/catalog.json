@@ -9,8 +9,8 @@
       "url": "barco.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 20856,
-      "sha256": "4a4e2f643cb6ef39bd0027438cda8f0e38c8c53c8de615b40234e8fdbbd127e9"
+      "sizeBytes": 31932,
+      "sha256": "236a6f816fcae900149a2dde119b163aa8dd40dadd4d327a997215e34c0be9ac"
     },
     {
       "id": "crucificado",
@@ -20,8 +20,8 @@
       "url": "consumado.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 187658,
-      "sha256": "5c876d85f3c8a2e2cf4c531c0c868645e9ac51b5ad32e896505bd1926b22d84c"
+      "sizeBytes": 69616,
+      "sha256": "6217470abdf52a1b68f5218e13d09bfabcf62b69fb9993e791e32aee92aebdb9"
     },
     {
       "id": "pedro_prisao",
@@ -31,8 +31,8 @@
       "url": "prisao_pedro.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 65996,
-      "sha256": "b72e09b2e5bf02a4a8c240808b63208b3c6d7f300ff063d10e8340bc4819714e"
+      "sizeBytes": 41776,
+      "sha256": "a00df46bbde0fdf8217fda33de33ba8a9a0b83a7886166fa797da4315f3ce476"
     },
     {
       "id": "mar_vermelho",
@@ -42,8 +42,8 @@
       "url": "mar_aberto.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 88434,
-      "sha256": "1c99e5b65716321375d3407511c5827d1a277ca7bf744d893ee6f53b99695e56"
+      "sizeBytes": 93960,
+      "sha256": "f393e83bac5cb236956f5d5af0042ada1b05e1b11b014db12bef88217c4480dd"
     },
     {
       "id": "jesus_ressucitado",
@@ -53,8 +53,8 @@
       "url": "jesus_ressucitou.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 80898,
-      "sha256": "63008b90a42893efb4948d0a0b746a98d4c9348daf1017f0da166fd4e4245694"
+      "sizeBytes": 85398,
+      "sha256": "8c42c7042af359346ce2feadd24101a76b3338177b24437ebf1164f485804253"
     },
     {
       "id": "ossos_secos",
@@ -64,8 +64,8 @@
       "url": "vale_ossos_secos.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 45654,
-      "sha256": "c3c689808985a9ccf146ee545dc49cef8f371903e05737b1fef87c7e7727d0c3"
+      "sizeBytes": 52850,
+      "sha256": "53352e88a0cf064127f0be5e0e8fdfc6225d4383909603a948e28a41c81c5877"
     },
     {
       "id": "azeite_viuva",
@@ -75,8 +75,8 @@
       "url": "azeite_da_viuva.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 54924,
-      "sha256": "bbe64f3d6885a2264c67154e08d41898d0f393bccff6675db998d6fe8025348f"
+      "sizeBytes": 60186,
+      "sha256": "bbc451175868dbfe2a0cfb1d18516e59b5daaa32f151bfc95af62741fc66702e"
     },
     {
       "id": "tunica_jose",
@@ -86,8 +86,8 @@
       "url": "tunica_jose.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 79314,
-      "sha256": "61e69b6b1aea7cfa4966f632948e6a4f7fae98dba2e57c257ffa469e0be414c6"
+      "sizeBytes": 49504,
+      "sha256": "58e34a49b8099454ab74a717ea402950cb0d0d9408d487466cf763a04d254077"
     },
     {
       "id": "arca_noe",
@@ -97,8 +97,8 @@
       "url": "arca_noe.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 123806,
-      "sha256": "43a4724dcbc465affae75af46feb399213133fe603642679eae11c1f57c3213c"
+      "sizeBytes": 69744,
+      "sha256": "a90d1eea1ffc5a640b70a18370602fc116b069a9807c8b56a4caa2fda6b1a143"
     },
     {
       "id": "arca_alianca",
@@ -108,8 +108,41 @@
       "url": "arca_alianca.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 58504,
-      "sha256": "bb78649daf732c445269538affc315b352f8a3cc81f40da75d98c9ea5d8d0df6"
+      "sizeBytes": 62298,
+      "sha256": "96a47b1cf7aa07dde1c3fb80d0777cb745306a55bceae9513f83cbdfb0ab675c"
+    },
+    {
+      "id": "salomao_bebe",
+      "title": "Sabedoria de Salomão",
+      "description": "Sabedoria de Salomão para descobrir a mãe do bebê vivo",
+      "thumbnail": "salomao_bebe-thumb.webp",
+      "url": "salomao_bebe.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 51662,
+      "sha256": "2705599723c310d805964ef75f86b7c6796ae918ce6685020222e84f02343789"
+    },
+    {
+      "id": "capacete",
+      "title": "Capacete Escudo Espada",
+      "description": "Capacete da salvação, escudo da fé, espada do espírito",
+      "thumbnail": "capacete-thumb.webp",
+      "url": "capacete.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 62154,
+      "sha256": "9cabc53dd8190f49a3e4895820068f38eb16c96308607b81650a066073122aa2"
+    },
+    {
+      "id": "davi_harpa",
+      "title": "A harpa do Rei Davi",
+      "description": "Davi toca sua harpa, lembrando de quando era pastor de ovelhas",
+      "thumbnail": "davi_harpa-thumb.webp",
+      "url": "davi_harpa.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 76638,
+      "sha256": "dea054a8cecff95b1fbb232e9a5d25f8e08a15a4319a84de416a9f5b2e538c49"
     }
   ]
 }
