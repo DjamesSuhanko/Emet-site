@@ -143,6 +143,17 @@
       "height": 400,
       "sizeBytes": 76638,
       "sha256": "dea054a8cecff95b1fbb232e9a5d25f8e08a15a4319a84de416a9f5b2e538c49"
+    },
+    {
+      "id": "santo_sudario",
+      "title": "Sudário de Cristo",
+      "description": "O sudário de Jesus, marcado com o número da perfeição",
+      "thumbnail": "santo_sudario-thumb.webp",
+      "url": "santo_sudario.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 62008,
+      "sha256": "6ac290c89376100e331c9899765295fbc63e1fe8e0e51db9109959017b73fe7d"
     }
   ]
 }
