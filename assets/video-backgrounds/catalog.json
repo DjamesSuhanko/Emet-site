@@ -9,7 +9,7 @@
       "url": "barco.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 47180,
+      "sizeBytes": 20856,
       "sha256": "4a4e2f643cb6ef39bd0027438cda8f0e38c8c53c8de615b40234e8fdbbd127e9"
     },
     {
@@ -20,7 +20,7 @@
       "url": "consumado.webp",
       "width": 1200,
       "height": 400,
-      "sizeBytes": 489112,
+      "sizeBytes": 187658,
       "sha256": "5c876d85f3c8a2e2cf4c531c0c868645e9ac51b5ad32e896505bd1926b22d84c"
     }
   ]
