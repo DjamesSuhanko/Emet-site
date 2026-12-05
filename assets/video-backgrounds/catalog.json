@@ -22,6 +22,61 @@
       "height": 400,
       "sizeBytes": 187658,
       "sha256": "5c876d85f3c8a2e2cf4c531c0c868645e9ac51b5ad32e896505bd1926b22d84c"
+    },
+    {
+      "id": "pedro_prisao",
+      "title": "Pedro liberto da prisão",
+      "description": "O anjo liberta Pedro da prisão.",
+      "thumbnail": "prisao_pedro-thumb.webp",
+      "url": "prisao_pedro.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 65996,
+      "sha256": "b72e09b2e5bf02a4a8c240808b63208b3c6d7f300ff063d10e8340bc4819714e"
+    },
+    {
+      "id": "mar_vermelho",
+      "title": "Mar vermelho",
+      "description": "Moisés abre o Mar Vermelho",
+      "thumbnail": "mar_aberto-thumb.webp",
+      "url": "mar_aberto.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 88434,
+      "sha256": "1c99e5b65716321375d3407511c5827d1a277ca7bf744d893ee6f53b99695e56"
+    },
+    {
+      "id": "jesus_ressucitado",
+      "title": "Ressurreição de Cristo",
+      "description": "Jesus ressuscitado, já não estava mais no sepulcro.",
+      "thumbnail": "jesus_ressucitou-thumb.webp",
+      "url": "jesus_ressucitou.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 80898,
+      "sha256": "63008b90a42893efb4948d0a0b746a98d4c9348daf1017f0da166fd4e4245694"
+    },
+    {
+      "id": "ossos_secos",
+      "title": "O Vale dos Ossos Secos",
+      "description": "A visão do Vale dos Ossos Secos",
+      "thumbnail": "vale_ossos_secos-thumb.webp",
+      "url": "vale_ossos_secos.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 45654,
+      "sha256": "c3c689808985a9ccf146ee545dc49cef8f371903e05737b1fef87c7e7727d0c3"
+    },
+    {
+      "id": "azeite_viuva",
+      "title": "O azeite da viúva",
+      "description": "Eliseu multiplica o azeite da viúva",
+      "thumbnail": "azeite_da_viuva-thumb.webp",
+      "url": "azeite_da_viuva.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 54924,
+      "sha256": "bbe64f3d6885a2264c67154e08d41898d0f393bccff6675db998d6fe8025348f"
     }
   ]
 }
