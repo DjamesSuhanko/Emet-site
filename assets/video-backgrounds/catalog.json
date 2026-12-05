@@ -77,6 +77,39 @@
       "height": 400,
       "sizeBytes": 54924,
       "sha256": "bbe64f3d6885a2264c67154e08d41898d0f393bccff6675db998d6fe8025348f"
+    },
+    {
+      "id": "tunica_jose",
+      "title": "A tunica de José",
+      "description": "A tunica manchada de sangue por seus irmão, para enganar o pia de José",
+      "thumbnail": "tunica_jose-thumb.webp",
+      "url": "tunica_jose.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 79314,
+      "sha256": "61e69b6b1aea7cfa4966f632948e6a4f7fae98dba2e57c257ffa469e0be414c6"
+    },
+    {
+      "id": "arca_noe",
+      "title": "Arca de Noé",
+      "description": "O interior da arca de Noé",
+      "thumbnail": "arca_noe-thumb.webp",
+      "url": "arca_noe.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 123806,
+      "sha256": "43a4724dcbc465affae75af46feb399213133fe603642679eae11c1f57c3213c"
+    },
+    {
+      "id": "arca_alianca",
+      "title": "Arca da Aliança",
+      "description": "A Arca da Aliança, em um acampamento no deserto",
+      "thumbnail": "arca_alianca-thumb.webp",
+      "url": "arca_alianca.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 58504,
+      "sha256": "bb78649daf732c445269538affc315b352f8a3cc81f40da75d98c9ea5d8d0df6"
     }
   ]
 }
