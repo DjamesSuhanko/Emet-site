@@ -1,0 +1,18 @@
+{
+  "images": [
+    {
+      "id": "barco_peixe",
+      "url": "barco.webp",
+      "width": 1200,
+      "height": 400,
+      "sha256": "128941328d9f1dd0f9459c702a37942f9a5384623336b10d91f0938b6519646f"
+    },
+    {
+      "id": "crucificado",
+      "url": "consumado.webp",
+      "width": 1200,
+      "height": 400,
+      "sha256": "96f44c03fc93dc70400b4508be199308ea00620866f8acca84888f58ac33eaad"
+    }
+  ]
+}
