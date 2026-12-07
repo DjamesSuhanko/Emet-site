@@ -154,6 +154,17 @@
       "height": 400,
       "sizeBytes": 62008,
       "sha256": "6ac290c89376100e331c9899765295fbc63e1fe8e0e51db9109959017b73fe7d"
+    },
+    {
+      "id": "vaso_oleiro",
+      "title": "O vaso do Oleiro",
+      "description": "Deus manda Jeremias observar o trabalho do Oleiro",
+      "thumbnail": "vaso_oleiro-thumb.webp",
+      "url": "vaso_oleiro.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 54946,
+      "sha256": "91ad210467585d8d5fe71545269f90b015c05f9add1a0abc651cec9423ff99cb"
     }
   ]
 }
