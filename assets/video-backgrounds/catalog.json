@@ -165,6 +165,17 @@
       "height": 400,
       "sizeBytes": 54946,
       "sha256": "91ad210467585d8d5fe71545269f90b015c05f9add1a0abc651cec9423ff99cb"
+    },
+    {
+      "id": "jonas_baleia",
+      "title": "Jonas e a baleia",
+      "description": "A baleia entrega Jonas na costa de Nínive",
+      "thumbnail": "jonas-thumb.webp",
+      "url": "jonas.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 53286,
+      "sha256": "94f95618eacaacca818d8333c6ab9d623819e0a637e9fe5ae1930743b971f853"
     }
   ]
 }
