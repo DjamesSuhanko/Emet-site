@@ -176,6 +176,17 @@
       "height": 400,
       "sizeBytes": 53286,
       "sha256": "94f95618eacaacca818d8333c6ab9d623819e0a637e9fe5ae1930743b971f853"
+    },
+    {
+      "id": "daniel_leoes",
+      "title": "Daniel na cova dos leões",
+      "description": "A cova dos leões, onde Daniel seria lançado",
+      "thumbnail": "daniel-thumb.webp",
+      "url": "daniel.webp",
+      "width": 1200,
+      "height": 400,
+      "sizeBytes": 69714,
+      "sha256": "01fdf085d06184bafa02e2ab51ba353b31d7400b95a97141d87737e6436835f9"
     }
   ]
 }
